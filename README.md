@@ -1,24 +1,26 @@
-<h1 align="center">¡Hola! Soy Gabo 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=Programador+Web+%7C+Full+Stack;TypeScript+%2B+JavaScript+%2B+Python;Estudiante+de+Desarrollador+de+Software" alt="Typing SVG" />
+  <img src="./BANNER_README.png" alt="GABODEV Programmer banner" width="100%" />
 </p>
 
----
+<h1 align="center">Hi! I'm Gabo 👋</h1>
 
-### 🧑‍💻 Sobre mí
-
-- 💻 Programador **Web** y Desarrollador de Software, orientado a Full Stack
-- 🔧 Experiencia en soporte técnico y mantenimiento de hardware y software
-- 🎓 Estudiante de **Tecnicatura Superior en Desarrollo de Software**
-- 🌎 Nativo de **Argentina, Mendoza** 🇦🇷
-- 🌐 Disponible para trabajo remoto
-- 🌐 Mi portafolio: [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
-- 🕸️ API de práctica: [SpiderWeb Argentina API](https://spiderwebargapi.com.ar/)
+<p align="center">Web Developer from Mendoza, Argentina 🇦🇷</p>
 
 ---
 
-### 🛠️ Stack & Herramientas
+### 🧑‍💻 About me
+
+- 💻 **Web** Programmer and Software Developer, focused on Full Stack
+- 🔧 Experience in technical support and hardware & software maintenance
+- 🎓 Student of the **Higher Technical Degree in Software Development**
+- 🌎 Based in **Mendoza, Argentina** 🇦🇷
+- 🌐 Available for remote work
+- 🌐 My portfolio: [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
+- 🕸️ Practice API: [SpiderWeb Argentina API](https://spiderwebargapi.com.ar/)
+
+---
+
+### 🛠️ Stack & Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -31,14 +33,14 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/IA%20%2F%20LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20%2F%20LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 ---
 
-### 📌 Proyectos destacados
+### 📌 Featured Projects
 
-- 🌐 **Portafolio** — [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
+- 🌐 **Portfolio** — [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
 - 💬 **SpiderChat** — [spiderwebarg-chat.vercel.app](https://spiderwebarg-chat.vercel.app/)
 - 👥 **SpiderWeb Community** — [spiderwebarg-community.vercel.app](https://spiderwebarg-community.vercel.app/)
 
@@ -52,16 +54,16 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GaboDev24&theme=radical" alt="racha de contribuciones" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GaboDev24&theme=radical" alt="contribution streak" />
 </p>
 
 ---
 
-### 📫 Contacto
+### 📫 Contact
 
 <p align="left">
   <a href="https://portafolio-gabo-dev.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/gabodev24" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
@@ -69,5 +71,5 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=GaboDev24&label=Visitas+al+perfil&color=F70000&style=flat" alt="contador de visitas" />
+  <img src="https://komarev.com/ghpvc/?username=GaboDev24&label=Profile+views&color=F70000&style=flat" alt="profile views counter" />
 </p>
