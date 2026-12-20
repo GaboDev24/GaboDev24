@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi! I'm Gabo 👋</h1>
 
-<p align="center">Web Developer from Mendoza, Argentina 🇦🇷</p>
+<p align="center">Web Developer and programmer from Mendoza, Argentina 🇦🇷</p>
 
 ---
 
