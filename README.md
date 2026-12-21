@@ -54,6 +54,7 @@
 - 🤖 **AI:** AI · LLMs · Best practices for AI-assisted programming
 - 🔁 **Automation:** n8n / Automations
 - 🔌 **Hardware & Electronics:** Arduino · Electronics · Hardware & software maintenance
+- 🗣️ **Languages:** Spanish · English
 - 🤝 **Soft skills:** Remote work · Problem solving · Teamwork · Proactivity · Punctuality · Videogames
 
 ---
