@@ -13,6 +13,7 @@
 - 💻 **Web** Programmer and Software Developer, focused on Full Stack
 - 🔧 Experience in technical support and hardware & software maintenance
 - 🎓 Student of the **Higher Technical Degree in Software Development**
+- 👨‍🏫 **Python** and **SQL** Teacher
 - 🌎 Based in **Mendoza, Argentina** 🇦🇷
 - 🌐 Available for remote work
 - 🌐 My portfolio: [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
