@@ -17,7 +17,7 @@
 - 🌎 Based in **Mendoza, Argentina** 🇦🇷
 - 🌐 Available for remote work
 - 🌐 My portfolio: [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
-- 🕸️ API Service: [SpiderWeb Argentina API](https://spiderwebargapi.com.ar/)
+- 🕸️ API Service: [Spider-Web ARG API](https://spiderwebargapi.com.ar/)
 
 ---
 
@@ -63,7 +63,6 @@
 ### 📌 Featured Projects
 
 - 🌐 **Portfolio** — [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
-- 💬 **SpiderChat** — [spiderwebarg-chat.vercel.app](https://spiderwebarg-chat.vercel.app/)
 - 👥 **SpiderWeb Community** — [spiderwebarg-community.vercel.app](https://spiderwebarg-community.vercel.app/)
 
 ---
