@@ -15,6 +15,7 @@
 - 🎓 Student of the **Higher Technical Degree in Software Development**
 - 👨‍🏫 **Python**, **SQL** and **IA** Teacher
 - 🌎 Based in **Mendoza, Argentina** 🇦🇷
+- 🎂 22 Years Old.
 - 🌐 Available for remote work
 - 🌐 My portfolio: [portafolio-gabo-dev.vercel.app](https://portafolio-gabo-dev.vercel.app/)
 - 🕸️ API Service: [Spider-Web ARG API](https://spiderwebargapi.com.ar/)
