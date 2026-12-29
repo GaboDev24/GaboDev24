@@ -55,7 +55,7 @@
 - ⚙️ **DevOps & Infrastructure:** Docker · Kubernetes · Infrastructure · Git · GitHub · Linux · Visual Studio Code
 - 🤖 **AI:** AI · LLMs · Best practices for AI-assisted programming
 - 🔁 **Automation:** n8n / Automations
-- 🔌 **Hardware & Electronics:** Arduino · Electronics · Hardware & software maintenance
+- 🔌 **Hardware & Electronics:** Arduino · Electronics · Hardware & software maintenance (PC)
 - 🗣️ **Languages:** Spanish · English
 - 🤝 **Soft skills:** Remote work · Problem solving · Teamwork · Proactivity · Punctuality · Videogames
 
