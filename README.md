@@ -51,7 +51,7 @@
 ### 🎯 Skills
 
 - 🌐 **Web & Programming:** HTML5 · CSS3 · Python · JavaScript · TypeScript · Java · C++ · SQL · APIs
-- 🗄️ **Databases:** Relational and non-relational databases (MongoDB)
+- 🗄️ **Databases:** Relational (MySQL, MariaDB, PostgreSQL) and non-relational databases (MongoDB)
 - ⚙️ **DevOps & Infrastructure:** Docker · Kubernetes · Infrastructure · Git · GitHub · Linux · Visual Studio Code
 - 🤖 **AI:** AI · LLMs · Best practices for AI-assisted programming
 - 🔁 **Automation:** n8n / Automations
